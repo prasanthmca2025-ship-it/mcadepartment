@@ -1,0 +1,104 @@
+/* MCA Department Website - Custom Styles */
+
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --accent-color: #198754;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+    color: white;
+    padding: 4rem 0;
+    border-radius: 0 0 2rem 2rem;
+}
+
+.card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+}
+
+.quick-link-card {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.quick-link-card:hover {
+    color: var(--primary-color);
+}
+
+.faculty-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.resource-item {
+    border-left: 4px solid var(--primary-color);
+    padding-left: 1rem;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 0.5rem;
+}
+
+.gallery-item img {
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.placement-stat {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.announcement-item {
+    border-left: 4px solid var(--accent-color);
+}
+
+.table-responsive {
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.btn-download {
+    padding: 0.25rem 0.75rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.sidebar-nav .nav-link {
+    border-radius: 0.5rem;
+}
+
+.sidebar-nav .nav-link:hover {
+    background: rgba(13, 110, 253, 0.1);
+}
+
+.sidebar-nav .nav-link.active {
+    background: var(--primary-color);
+    color: white !important;
+}
